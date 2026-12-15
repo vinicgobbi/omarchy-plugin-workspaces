@@ -1,3 +1,9 @@
+## v0.2.1 (2026-12-15)
+
+### Perf
+
+- **workspaces**: foca o workspace pelo socket do Hyprland, sem hyprctl
+
 ## v0.2.0 (2026-11-03)
 
 ### Feat
