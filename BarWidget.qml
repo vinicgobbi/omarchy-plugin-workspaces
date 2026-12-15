@@ -3,6 +3,7 @@ import QtQuick.Layouts
 import Quickshell
 import Quickshell.Hyprland
 import qs.Commons
+import qs.Commons as Commons
 import qs.Ui
 
 BarWidget {
@@ -71,7 +72,7 @@ BarWidget {
         bar: root.bar
         text: modelData === 10 ? "0" : String(modelData)
         active: current
-        activeColor: Color.background
+        activeColor: Commons.Color.background
         opacity: occupied || current ? 1 : 0.5
         horizontalMargin: 6
         verticalPadding: 6
@@ -85,7 +86,7 @@ BarWidget {
           width: Style.space(18)
           height: Style.space(18)
           radius: Math.max(2, Style.cornerRadius)
-          color: Color.accent
+          color: Commons.Color.accent
           opacity: button.current ? 1 : 0
 
           Behavior on opacity {
